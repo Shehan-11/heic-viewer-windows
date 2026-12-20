@@ -53,8 +53,18 @@ class App(tk.Tk):
         self.photo = None
         self._resize_job = None
 
+        self._set_icon()
         self._build_ui()
         self.add_files(initial_files)
+
+    def _set_icon(self):
+        base = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
+        icon = os.path.join(base, "assets", "icon.ico")
+        if os.path.exists(icon):
+            try:
+                self.iconbitmap(icon)
+            except tk.TclError:
+                pass
 
     # ---------- UI ----------
     def _build_ui(self):

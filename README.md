@@ -14,12 +14,22 @@ A small, free, open-source app for viewing iPhone **.heic / .heif** photos on Wi
 - Existing files are never overwritten: a new copy is saved as `photo (1).jpg`.
 - Conversion runs in the background, with a progress bar.
 
-## Requirements
+## Download (no install needed)
+
+1. Go to the [**latest release**](https://github.com/Shehan-11/heic-viewer-windows/releases/latest) and download **`HEICViewer.exe`**.
+2. Double-click it. It doesn't need installing or Python.
+
+> Windows SmartScreen may warn you because the .exe isn't code-signed. Click **More info → Run anyway**.
+> If you'd rather not trust a downloaded .exe, run the app from source (below) or build the .exe yourself.
+
+## Run from source
+
+Requirements:
 
 - Windows 10 or 11
 - [Python 3.9+](https://www.python.org/downloads/). When you install it, tick **"Add Python to PATH"**.
 
-## Getting started
+Steps:
 
 1. Download this repository: **Code → Download ZIP**, then extract it. Or clone it:
    ```powershell
@@ -40,6 +50,10 @@ You can also pass files on the command line:
 ```powershell
 python heic_viewer.py photo1.heic photo2.heic
 ```
+
+## Build the .exe yourself
+
+Double-click **`build_exe.bat`**. It installs [PyInstaller](https://pyinstaller.org/) and creates `dist\HEICViewer.exe`.
 
 ## Keyboard shortcuts
 
